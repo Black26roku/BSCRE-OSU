@@ -114,7 +114,30 @@ body {
     padding: 16px 0;
   }
 
-  .nav ul {
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    cursor: pointer;
+    font-size: 1.5rem;
+  }
+
+  #menuToggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+  }
+
+  #menuToggle:checked ~ .nav-links {
+    display: block;
+  }
+
+  .nav-links ul {
     flex-direction: column;
     gap: 8px;
   }
